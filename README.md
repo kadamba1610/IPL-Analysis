@@ -89,7 +89,6 @@ This project presents an interactive **IPL (Indian Premier League) Data Analysis
 **Kadambavanam**
 
 * 💼 Aspiring Data Analyst
-* 🔗 Add your LinkedIn / GitHub profile here
 
 ---
 
